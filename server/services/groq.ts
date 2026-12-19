@@ -7,7 +7,7 @@ import type {
   MemoryItem,
   TicketStatus,
 } from '../../shared/types.js';
-import { sanitizeForPromptEnvelope } from '../security.js';
+import { sanitizeForPromptEnvelope } from '../security.ts';
 
 export const DEFAULT_GROQ_MODEL = 'openai/gpt-oss-120b';
 

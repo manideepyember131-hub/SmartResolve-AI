@@ -41,7 +41,7 @@ import {
   setTicketStatus,
   toPublicProfile,
   type StoredUser,
-} from './server/store.js';
+} from './server/store.ts';
 import {
   checkHindsightHealth,
   deleteAllCustomerMemories,
@@ -50,9 +50,9 @@ import {
   recallCustomerMemories,
   reflectOnCustomerMemories,
   retainCustomerMemory,
-} from './server/services/hindsight.js';
-import { generateSupportResponse, getGroqConfig } from './server/services/groq.js';
-import { DEMO_SEEDS_BY_CUSTOMER } from './server/demoData.js';
+} from './server/services/hindsight.ts';
+import { generateSupportResponse, getGroqConfig } from './server/services/groq.ts';
+import { DEMO_SEEDS_BY_CUSTOMER } from './server/demoData.ts';
 
 interface AuthenticatedRequest extends Request {
   authUser?: StoredUser;
