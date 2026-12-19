@@ -1,0 +1,6 @@
+{
+  "name": "SmartResolve AI",
+  "description": "Intelligent customer support agent with persistent customer memory powered by Groq and Hindsight Cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

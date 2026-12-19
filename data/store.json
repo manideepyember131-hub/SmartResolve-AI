@@ -1,0 +1,2284 @@
+{
+  "users": [
+    {
+      "customerId": "CUST-DEMO-01",
+      "email": "elena.demo@smartresolve.example",
+      "fullName": "Elena Vance",
+      "isDemo": true,
+      "avatarUrl": "/src/assets/images/avatar_demo_customer_1797688429047.jpg",
+      "createdAt": "2026-12-15T16:26:40.809Z",
+      "loginCount": 3,
+      "lastSeenAt": "2026-12-17T16:26:40.809Z"
+    },
+    {
+      "customerId": "CUST-DEMO-02",
+      "email": "marcus.demo@smartresolve.example",
+      "fullName": "Marcus Reed",
+      "isDemo": true,
+      "createdAt": "2026-12-15T16:26:40.809Z",
+      "loginCount": 2,
+      "lastSeenAt": "2026-12-17T16:26:40.809Z"
+    },
+    {
+      "customerId": "CUST-261C00",
+      "email": "mani@gmail.com",
+      "fullName": "Manideep",
+      "isDemo": false,
+      "passwordHash": "eff4e1e7d07e0e7b0cfd2af89e6f9e07:5500ecd3a130667e806484f74a78b710bf832e69a44ed0c0ed8a81858c0342d1b83cce58ec1d479f15ac59ed100b1b01423ff550992d8c77f71268767f85bfbb",
+      "createdAt": "2026-12-19T16:27:16.761Z",
+      "loginCount": 7,
+      "lastSeenAt": "2026-12-19T17:13:46.357Z"
+    }
+  ],
+  "sessions": [
+    {
+      "tokenHash": "1d09b71353954c483ca63b389fa2eab0857c0b692087957d460b2cd77240ec81",
+      "customerId": "CUST-261C00",
+      "createdAt": "2026-12-19T16:27:36.770Z",
+      "expiresAt": "2026-12-20T16:27:36.770Z"
+    },
+    {
+      "tokenHash": "748a06b0a5d0e8aab107cc07d41883ddcd151a959dccd089279e686fabcf6688",
+      "customerId": "CUST-261C00",
+      "createdAt": "2026-12-19T16:29:33.114Z",
+      "expiresAt": "2026-12-20T16:29:33.114Z"
+    },
+    {
+      "tokenHash": "c74d9a5b551f010e85382640b72aa1af88af6ad563c4835e456205be122f1af6",
+      "customerId": "CUST-261C00",
+      "createdAt": "2026-12-19T16:32:53.245Z",
+      "expiresAt": "2026-12-20T16:32:53.245Z"
+    },
+    {
+      "tokenHash": "ee4aa5763d694ea829394e8bcf76d96f789d729f4779cb24dd0719bfc2168440",
+      "customerId": "CUST-261C00",
+      "createdAt": "2026-12-19T16:34:20.797Z",
+      "expiresAt": "2026-12-20T16:34:20.797Z"
+    },
+    {
+      "tokenHash": "85f9e40a6da45e2f3fb9a5431e0d0478f898e3455b5dfe400102d43f78b2fc22",
+      "customerId": "CUST-261C00",
+      "createdAt": "2026-12-19T16:38:03.855Z",
+      "expiresAt": "2026-12-20T16:38:03.855Z"
+    },
+    {
+      "tokenHash": "8aa859ce4fb29634b4bbf2f1925cb2e62763122352f5d4ef7ee5d467c6bae788",
+      "customerId": "CUST-261C00",
+      "createdAt": "2026-12-19T17:13:46.381Z",
+      "expiresAt": "2026-12-20T17:13:46.381Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "TKT-1041",
+      "customerId": "CUST-DEMO-01",
+      "title": "Laptop Wi-Fi keeps disconnecting",
+      "description": "Synthetic demo ticket: Dell XPS 15 on Windows 11 drops Wi-Fi every 20 minutes during video calls. Restarting the router did not solve it.",
+      "status": "resolved",
+      "solutionProvided": "Updated the Intel Wi-Fi network adapter driver to the latest version and restarted the laptop.",
+      "failedAttempts": [
+        "Restarting the router did not solve the disconnections."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-15T16:26:40.809Z",
+      "updatedAt": "2026-12-17T16:26:40.809Z",
+      "resolvedAt": "2026-12-17T16:26:40.809Z"
+    },
+    {
+      "id": "TKT-1048",
+      "customerId": "CUST-DEMO-01",
+      "title": "Intermittent Wi-Fi drop after sleep mode",
+      "description": "Synthetic demo ticket: Following up on brief drops after waking the Dell XPS 15 from sleep on Windows 11.",
+      "status": "open",
+      "failedAttempts": [
+        "Restarting the router"
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-17T16:26:40.809Z",
+      "updatedAt": "2026-12-19T16:26:40.809Z"
+    },
+    {
+      "id": "TKT-2019",
+      "customerId": "CUST-DEMO-02",
+      "title": "Bluetooth headset audio cutting out",
+      "description": "Synthetic demo ticket: MacBook Air M2 on macOS Sequoia drops audio on wireless headphones during calls.",
+      "status": "resolved",
+      "solutionProvided": "Reset the Audio MIDI sample rate to 48 kHz and re-paired the headset.",
+      "failedAttempts": [
+        "Toggling Bluetooth off and on did not fix the dropout."
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-15T16:26:40.809Z",
+      "updatedAt": "2026-12-17T16:26:40.809Z",
+      "resolvedAt": "2026-12-17T16:26:40.809Z"
+    },
+    {
+      "id": "TKT-1072",
+      "customerId": "CUST-261C00",
+      "title": "Wi‑Fi disconnects frequently on Dell Inspiron (Windows 11)",
+      "description": "Customer reported Wi‑Fi dropping every few minutes; router restart failed; driver update resolved the issue.",
+      "status": "resolved",
+      "solutionProvided": "Updated Wi‑Fi driver",
+      "failedAttempts": [
+        "Router restart"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-19T16:39:21.290Z",
+      "updatedAt": "2026-12-19T16:41:14.096Z",
+      "resolvedAt": "2026-12-19T16:41:14.096Z"
+    },
+    {
+      "id": "TKT-1063",
+      "customerId": "CUST-261C00",
+      "title": "Wi‑Fi disconnects again",
+      "description": "Customer experienced recurring Wi‑Fi drops; resolved by running Windows network troubleshooter.",
+      "status": "resolved",
+      "solutionProvided": "Ran Windows network troubleshooter",
+      "failedAttempts": [],
+      "isDemo": false,
+      "createdAt": "2026-12-19T16:42:10.813Z",
+      "updatedAt": "2026-12-19T16:43:32.994Z",
+      "resolvedAt": "2026-12-19T16:43:32.994Z"
+    },
+    {
+      "id": "TKT-1078",
+      "customerId": "CUST-261C00",
+      "title": "Wi‑Fi disconnecting again",
+      "description": "Customer reports Wi‑Fi disconnects recurring on Dell Inspiron with Windows 11 after previous fixes.",
+      "status": "open",
+      "failedAttempts": [
+        "Router restart previously attempted and failed"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-19T16:44:05.865Z",
+      "updatedAt": "2026-12-19T16:44:05.865Z"
+    },
+    {
+      "id": "TKT-1058",
+      "customerId": "CUST-261C00",
+      "title": "Wi‑Fi driver update resolved connectivity issue",
+      "description": "Customer confirmed that updating the Wi‑Fi driver fixed the frequent disconnections on their Dell Inspiron running Windows 11.",
+      "status": "resolved",
+      "solutionProvided": "Updated Wi‑Fi driver",
+      "failedAttempts": [],
+      "isDemo": false,
+      "createdAt": "2026-12-19T17:15:39.813Z",
+      "updatedAt": "2026-12-19T17:15:39.813Z",
+      "resolvedAt": "2026-12-19T17:15:39.813Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "title": "Internet connection issue",
+      "lastMessagePreview": "Great to hear that updating the Wi‑Fi driver fixed the connection issue on your Dell Insp…",
+      "messageCount": 6,
+      "createdAt": "2026-12-19T16:38:45.061Z",
+      "updatedAt": "2026-12-19T16:41:22.663Z"
+    },
+    {
+      "id": "conv-4be75550-19c1-4880-9b12-00e2e2482002",
+      "customerId": "CUST-261C00",
+      "title": "Wi-Fi disconnection problem",
+      "lastMessagePreview": "Glad to hear the network troubleshooter got your Wi‑Fi working again! If the disconnects…",
+      "messageCount": 4,
+      "createdAt": "2026-12-19T16:41:39.723Z",
+      "updatedAt": "2026-12-19T16:43:38.392Z"
+    },
+    {
+      "id": "conv-a6d76809-1e00-4ff2-b269-f634de0d7785",
+      "customerId": "CUST-261C00",
+      "title": "Wi-Fi disconnection problem",
+      "lastMessagePreview": "Welcome back! I see you're still having Wi‑Fi disconnects on your Dell Inspiron with Wind…",
+      "messageCount": 2,
+      "createdAt": "2026-12-19T16:43:52.510Z",
+      "updatedAt": "2026-12-19T16:44:17.644Z"
+    },
+    {
+      "id": "conv-60207e98-21c6-4201-b435-1065c045c414",
+      "customerId": "CUST-261C00",
+      "title": "Do you remember my previous problem",
+      "lastMessagePreview": "I'm glad to hear that updating the Wi‑Fi driver solved the problem! If anything else come…",
+      "messageCount": 4,
+      "createdAt": "2026-12-19T17:14:00.911Z",
+      "updatedAt": "2026-12-19T17:15:46.187Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "f563da8b-23f1-4f91-a5bc-a2f83b896cdf",
+      "conversationId": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "\"Do you remember my previous Wi-Fi problem?\"",
+      "createdAt": "2026-12-19T16:38:45.069Z"
+    },
+    {
+      "id": "dff6d081-f464-40cc-973e-0f1638cede3d",
+      "conversationId": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "I’m sorry, I don’t have a record of a previous Wi‑Fi issue for you, but I’m happy to help you with any current problem you’re experiencing. Could you tell me what’s happening with your Wi‑Fi right now?",
+      "createdAt": "2026-12-19T16:38:47.287Z",
+      "recalledMemories": [],
+      "savedMemories": [],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": false,
+        "recalledCount": 0,
+        "retained": false,
+        "retainedCount": 0,
+        "reflectionUsed": false
+      },
+      "suggestedNextSteps": [
+        "Describe the Wi‑Fi issue you’re facing"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "8a76e665-9ffc-4269-9ab3-ac7ac77e953c",
+      "conversationId": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "My laptop Wi-Fi keeps disconnecting every few minutes. I use a Dell Inspiron laptop with Windows 11. I have already tried restarting my router, but it did not solve the problem. Please help me.",
+      "createdAt": "2026-12-19T16:39:20.143Z"
+    },
+    {
+      "id": "bf83bc58-061a-4731-8ff0-b06ca9d512b2",
+      "conversationId": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "I’m sorry you’re dealing with those Wi‑Fi drops. Let’s try a few more steps to get your Dell Inspiron on Windows 11 staying connected.",
+      "createdAt": "2026-12-19T16:39:30.822Z",
+      "recalledMemories": [],
+      "savedMemories": [
+        {
+          "category": "past_ticket",
+          "text": "Laptop Wi‑Fi disconnects every few minutes"
+        },
+        {
+          "category": "environment",
+          "text": "Dell Inspiron laptop running Windows 11"
+        },
+        {
+          "category": "solution_failed",
+          "text": "Restarting the router did not fix the issue"
+        }
+      ],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": false,
+        "recalledCount": 0,
+        "retained": true,
+        "retainedCount": 3,
+        "reflectionUsed": false
+      },
+      "suggestedNextSteps": [
+        "Check and update Wi‑Fi driver",
+        "Disable power‑saving for the network adapter",
+        "Run Windows Network Troubleshooter"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "1720b672-8083-46b9-8bd1-8eb3522db3c5",
+      "conversationId": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "ok,my wifi is working after updating the wifi driver",
+      "createdAt": "2026-12-19T16:41:05.896Z"
+    },
+    {
+      "id": "fc6fd054-914a-402a-a08e-bdf2589c003a",
+      "conversationId": "conv-eb5fdc72-e69e-4aaa-823f-7fc01f11dba5",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "Great to hear that updating the Wi‑Fi driver fixed the connection issue on your Dell Inspiron with Windows 11! Let me close this ticket for you. If anything else comes up, just let me know.",
+      "createdAt": "2026-12-19T16:41:22.663Z",
+      "recalledMemories": [
+        {
+          "id": "b52f130a-ec82-49fd-a65c-ff13efae87ac",
+          "documentId": "920d39f5-8abe-4714-a77f-72aa0ed472fd",
+          "text": "Customer reported that their laptop Wi-Fi disconnects every few minutes. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "31ac5feb-7376-4ea2-a1ec-fadcc88709e4",
+          "documentId": null,
+          "text": "The customer reported that their laptop Wi-Fi disconnects every few minutes on 2026-12-19.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "096499bc-cc75-40c4-b62c-3d71397030b0",
+          "documentId": "2e738a9f-e720-4229-90dd-4bbd97551b5f",
+          "text": "Customer reported that restarting the router did not resolve their issue. | When: 2026-12-19 | Involving: Customer | Troubleshooting step failed.",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "59bc095e-c1c9-454d-ab5c-02a6c86ecbda",
+          "documentId": "ed833ee0-56df-4303-90f2-970935fe8351",
+          "text": "Customer is using a Dell Inspiron laptop running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c3f8478f-8c97-4047-8d68-055bcd6515fc",
+          "documentId": null,
+          "text": "Customer is running Windows 11.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "e589bdfa-7665-4d44-8b60-2b0896687298",
+          "documentId": null,
+          "text": "Restarting the router did not resolve the customer's issue.",
+          "category": "solution_failed",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "6a669e88-1c39-41ec-b2c7-d81f609ad930",
+          "documentId": null,
+          "text": "Customer is using a Dell Inspiron laptop.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        }
+      ],
+      "savedMemories": [
+        {
+          "category": "solution_worked",
+          "text": "Updating the Wi‑Fi driver resolved the laptop's frequent disconnects"
+        },
+        {
+          "category": "environment",
+          "text": "Customer uses a Dell Inspiron laptop running Windows 11"
+        },
+        {
+          "category": "past_ticket",
+          "text": "Support issue \"Wi‑Fi disconnects frequently on Dell Inspiron (Windows 11)\" (status: resolved): Customer reported Wi‑Fi dropping every few minutes; router restart failed; driver update resolved the issue."
+        }
+      ],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": true,
+        "recalledCount": 7,
+        "retained": true,
+        "retainedCount": 3,
+        "reflectionUsed": true
+      },
+      "suggestedNextSteps": [
+        "Is there anything else I can help you with today?"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "95d60740-fed0-4bcf-a165-d342c7ab4c94",
+      "conversationId": "conv-4be75550-19c1-4880-9b12-00e2e2482002",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "My Wi-Fi is disconnecting again. Can you help me?",
+      "createdAt": "2026-12-19T16:42:03.922Z"
+    },
+    {
+      "id": "2d3107ea-6599-4ddb-8ec7-b006fc7984b3",
+      "conversationId": "conv-4be75550-19c1-4880-9b12-00e2e2482002",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "Welcome back! I see your Dell Inspiron on Windows 11 is having Wi‑Fi drops again. Since restarting the router didn’t help before, let’s focus on the driver. Could you check the current Wi‑Fi driver version and, if it’s not the latest, update it again? If the driver is already up‑to‑date, we can run Windows’ network troubleshooter or reinstall the driver.",
+      "createdAt": "2026-12-19T16:42:13.879Z",
+      "recalledMemories": [
+        {
+          "id": "31ac5feb-7376-4ea2-a1ec-fadcc88709e4",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue on the customer's Dell Inspiron running Windows 11 was resolved by updating the driver on 2026-12-19.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "426e93ea-d712-4590-a725-19ec03547d29",
+          "documentId": "fbf2f9ca-6a2b-45fa-b1e5-dc1b243f782b",
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "4a50d934-2976-4803-ad4c-b38d3cacb28b",
+          "documentId": null,
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects on 2026-12-19.",
+          "category": "solution_worked",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "b7880485-a4bf-447e-b531-af0801f4125d",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "a8d8013f-537b-4430-a194-251ce4db57b5",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "c7ae9962-bcd1-4d49-9d03-c44d3f6a2789",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer reported frequent Wi-Fi disconnections on a Dell Inspiron running Windows 11. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "20a549df-eeac-49f6-81bc-071d6f0b774d",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer attempted to resolve Wi-Fi issues by restarting the router, but it failed. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "13c5120e-1dba-4863-ac4f-bd7bd74faf06",
+          "documentId": null,
+          "text": "The customer attempted to resolve Wi-Fi issues by restarting the router, but it failed.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "096499bc-cc75-40c4-b62c-3d71397030b0",
+          "documentId": "2e738a9f-e720-4229-90dd-4bbd97551b5f",
+          "text": "Customer reported that restarting the router did not resolve their issue. | When: 2026-12-19 | Involving: Customer | Troubleshooting step failed.",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "e589bdfa-7665-4d44-8b60-2b0896687298",
+          "documentId": null,
+          "text": "Restarting the router did not resolve the customer's issue.",
+          "category": "solution_failed",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "b52f130a-ec82-49fd-a65c-ff13efae87ac",
+          "documentId": "920d39f5-8abe-4714-a77f-72aa0ed472fd",
+          "text": "Customer reported that their laptop Wi-Fi disconnects every few minutes. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "c3f8478f-8c97-4047-8d68-055bcd6515fc",
+          "documentId": null,
+          "text": "Customer is running Windows 11.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "5d88f9e4-be34-43db-b626-529792b39820",
+          "documentId": "86f40c68-872c-4047-ac94-9a13c67d603e",
+          "text": "Customer uses a Dell Inspiron laptop running Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "59bc095e-c1c9-454d-ab5c-02a6c86ecbda",
+          "documentId": "ed833ee0-56df-4303-90f2-970935fe8351",
+          "text": "Customer is using a Dell Inspiron laptop running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6eed2960-20d0-45b5-81db-fedaec1a49d8",
+          "documentId": null,
+          "text": "The customer's laptop is a Dell Inspiron running Windows 11.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6a669e88-1c39-41ec-b2c7-d81f609ad930",
+          "documentId": null,
+          "text": "Customer is using a Dell Inspiron laptop.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        }
+      ],
+      "savedMemories": [
+        {
+          "category": "past_ticket",
+          "text": "Customer reports Wi‑Fi disconnecting again on Dell Inspiron Windows 11"
+        }
+      ],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": true,
+        "recalledCount": 16,
+        "retained": true,
+        "retainedCount": 1,
+        "reflectionUsed": true
+      },
+      "suggestedNextSteps": [
+        "Check current Wi‑Fi driver version",
+        "Update or reinstall Wi‑Fi driver",
+        "Run Windows network troubleshooter"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "f2b2d3ed-af3b-41ef-a18a-8f1a3fd3ccb6",
+      "conversationId": "conv-4be75550-19c1-4880-9b12-00e2e2482002",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "ok,by running network troubleshooter my wifi is working properly now thank you",
+      "createdAt": "2026-12-19T16:43:23.736Z"
+    },
+    {
+      "id": "f5e7d866-d90e-476e-890f-39a153ee5745",
+      "conversationId": "conv-4be75550-19c1-4880-9b12-00e2e2482002",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "Glad to hear the network troubleshooter got your Wi‑Fi working again! If the disconnects return, feel free to let us know and we’ll dive back in.",
+      "createdAt": "2026-12-19T16:43:38.392Z",
+      "recalledMemories": [
+        {
+          "id": "b7880485-a4bf-447e-b531-af0801f4125d",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:41:50.873000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "a8d8013f-537b-4430-a194-251ce4db57b5",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "426e93ea-d712-4590-a725-19ec03547d29",
+          "documentId": "fbf2f9ca-6a2b-45fa-b1e5-dc1b243f782b",
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "31ac5feb-7376-4ea2-a1ec-fadcc88709e4",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue on the customer's Dell Inspiron running Windows 11 was resolved by updating the driver on 2026-12-19.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:41:50.873000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "4a50d934-2976-4803-ad4c-b38d3cacb28b",
+          "documentId": null,
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects on 2026-12-19.",
+          "category": "solution_worked",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "b52f130a-ec82-49fd-a65c-ff13efae87ac",
+          "documentId": "920d39f5-8abe-4714-a77f-72aa0ed472fd",
+          "text": "Customer reported that their laptop Wi-Fi disconnects every few minutes. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "13c5120e-1dba-4863-ac4f-bd7bd74faf06",
+          "documentId": null,
+          "text": "The customer attempted to resolve Wi-Fi issues by restarting the router, but it failed.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "7d100074-7d52-424c-857f-f997d5c7b9c5",
+          "documentId": "a79be90d-757f-4497-b145-9d9d9b9cf42a",
+          "text": "Customer reports persistent Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: Customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:41:50.873000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "e589bdfa-7665-4d44-8b60-2b0896687298",
+          "documentId": null,
+          "text": "Restarting the router did not resolve the customer's issue.",
+          "category": "solution_failed",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "20a549df-eeac-49f6-81bc-071d6f0b774d",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer attempted to resolve Wi-Fi issues by restarting the router, but it failed. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "c7ae9962-bcd1-4d49-9d03-c44d3f6a2789",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer reported frequent Wi-Fi disconnections on a Dell Inspiron running Windows 11. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "5d88f9e4-be34-43db-b626-529792b39820",
+          "documentId": "86f40c68-872c-4047-ac94-9a13c67d603e",
+          "text": "Customer uses a Dell Inspiron laptop running Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6a669e88-1c39-41ec-b2c7-d81f609ad930",
+          "documentId": null,
+          "text": "Customer is using a Dell Inspiron laptop.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6eed2960-20d0-45b5-81db-fedaec1a49d8",
+          "documentId": null,
+          "text": "The customer's laptop is a Dell Inspiron running Windows 11.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c3f8478f-8c97-4047-8d68-055bcd6515fc",
+          "documentId": null,
+          "text": "Customer is running Windows 11.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "096499bc-cc75-40c4-b62c-3d71397030b0",
+          "documentId": "2e738a9f-e720-4229-90dd-4bbd97551b5f",
+          "text": "Customer reported that restarting the router did not resolve their issue. | When: 2026-12-19 | Involving: Customer | Troubleshooting step failed.",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "59bc095e-c1c9-454d-ab5c-02a6c86ecbda",
+          "documentId": "ed833ee0-56df-4303-90f2-970935fe8351",
+          "text": "Customer is using a Dell Inspiron laptop running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        }
+      ],
+      "savedMemories": [
+        {
+          "category": "past_ticket",
+          "text": "Customer reported Wi‑Fi disconnecting again on Dell Inspiron with Windows 11"
+        },
+        {
+          "category": "solution_worked",
+          "text": "Running Windows network troubleshooter resolved the Wi‑Fi issue"
+        }
+      ],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": true,
+        "recalledCount": 17,
+        "retained": true,
+        "retainedCount": 2,
+        "reflectionUsed": true
+      },
+      "suggestedNextSteps": [
+        "Monitor Wi‑Fi stability",
+        "Contact support if issue returns"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "7413fa92-9ed9-4f21-8342-e86d97daf8ef",
+      "conversationId": "conv-a6d76809-1e00-4ff2-b269-f634de0d7785",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "My Wi-Fi is disconnecting again. Can you help me?",
+      "createdAt": "2026-12-19T16:43:58.358Z"
+    },
+    {
+      "id": "04336ac3-159f-48e6-acbe-4e1c04209fc6",
+      "conversationId": "conv-a6d76809-1e00-4ff2-b269-f634de0d7785",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "Welcome back! I see you're still having Wi‑Fi disconnects on your Dell Inspiron with Windows 11. Since restarting the router didn’t help before, let’s try the two fixes that worked earlier: run the Windows network troubleshooter and make sure the Wi‑Fi driver is up to date. If that doesn’t solve it, we can look at Windows updates or other settings.",
+      "createdAt": "2026-12-19T16:44:17.644Z",
+      "recalledMemories": [
+        {
+          "id": "31ac5feb-7376-4ea2-a1ec-fadcc88709e4",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue on the customer's Dell Inspiron running Windows 11 was resolved by updating the driver on 2026-12-19.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:12.165000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "78526504-3e4d-4303-93fa-abe36deeaa0b",
+          "documentId": "bbbbec29-2b84-4740-8471-34313061325e",
+          "text": "Running Windows network troubleshooter resolved the Wi-Fi issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:15.469000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11"
+          ]
+        },
+        {
+          "id": "4a50d934-2976-4803-ad4c-b38d3cacb28b",
+          "documentId": null,
+          "text": "The Wi-Fi issue was resolved by running the Windows network troubleshooter on 2026-12-19, replacing the previous resolution of updating the Wi-Fi driver.",
+          "category": "solution_worked",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:15.469000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "b7880485-a4bf-447e-b531-af0801f4125d",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:12.165000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "426e93ea-d712-4590-a725-19ec03547d29",
+          "documentId": "fbf2f9ca-6a2b-45fa-b1e5-dc1b243f782b",
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "7d100074-7d52-424c-857f-f997d5c7b9c5",
+          "documentId": "a79be90d-757f-4497-b145-9d9d9b9cf42a",
+          "text": "Customer reports persistent Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: Customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:41:50.873000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c7ae9962-bcd1-4d49-9d03-c44d3f6a2789",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer reported frequent Wi-Fi disconnections on a Dell Inspiron running Windows 11. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "1b7b7e90-b8b1-47a2-ba0d-c59b4853c6b5",
+          "documentId": "6c56436e-00a7-49d7-9da7-5487b12afe12",
+          "text": "Customer reported recurring Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:12.165000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "a8d8013f-537b-4430-a194-251ce4db57b5",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "b52f130a-ec82-49fd-a65c-ff13efae87ac",
+          "documentId": "920d39f5-8abe-4714-a77f-72aa0ed472fd",
+          "text": "Customer reported that their laptop Wi-Fi disconnects every few minutes. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "20a549df-eeac-49f6-81bc-071d6f0b774d",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer attempted to resolve Wi-Fi issues by restarting the router, but it failed. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "e589bdfa-7665-4d44-8b60-2b0896687298",
+          "documentId": null,
+          "text": "Restarting the router did not resolve the customer's issue.",
+          "category": "solution_failed",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "096499bc-cc75-40c4-b62c-3d71397030b0",
+          "documentId": "2e738a9f-e720-4229-90dd-4bbd97551b5f",
+          "text": "Customer reported that restarting the router did not resolve their issue. | When: 2026-12-19 | Involving: Customer | Troubleshooting step failed.",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "13c5120e-1dba-4863-ac4f-bd7bd74faf06",
+          "documentId": null,
+          "text": "The customer attempted to resolve Wi-Fi issues by restarting the router, but it failed.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "6eed2960-20d0-45b5-81db-fedaec1a49d8",
+          "documentId": null,
+          "text": "The customer's laptop is a Dell Inspiron running Windows 11.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "59bc095e-c1c9-454d-ab5c-02a6c86ecbda",
+          "documentId": "ed833ee0-56df-4303-90f2-970935fe8351",
+          "text": "Customer is using a Dell Inspiron laptop running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6a669e88-1c39-41ec-b2c7-d81f609ad930",
+          "documentId": null,
+          "text": "Customer is using a Dell Inspiron laptop.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c3f8478f-8c97-4047-8d68-055bcd6515fc",
+          "documentId": null,
+          "text": "Customer is running Windows 11.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "5d88f9e4-be34-43db-b626-529792b39820",
+          "documentId": "86f40c68-872c-4047-ac94-9a13c67d603e",
+          "text": "Customer uses a Dell Inspiron laptop running Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        }
+      ],
+      "savedMemories": [
+        {
+          "category": "past_ticket",
+          "text": "Customer reports recurring Wi‑Fi disconnection issues on a Dell Inspiron running Windows 11"
+        },
+        {
+          "category": "environment",
+          "text": "Customer uses a Dell Inspiron laptop with Windows 11"
+        },
+        {
+          "category": "solution_failed",
+          "text": "Restarting the router did not resolve the Wi‑Fi issue"
+        },
+        {
+          "category": "solution_worked",
+          "text": "Running the Windows network troubleshooter resolved the Wi‑Fi issue"
+        },
+        {
+          "category": "solution_worked",
+          "text": "Updating the Wi‑Fi driver resolved the Wi‑Fi issue"
+        }
+      ],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": true,
+        "recalledCount": 19,
+        "retained": true,
+        "retainedCount": 5,
+        "reflectionUsed": true
+      },
+      "suggestedNextSteps": [
+        "Run Windows network troubleshooter",
+        "Update Wi‑Fi driver",
+        "Check for Windows updates"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "7832d8e5-42e4-4dc0-bdc5-31b86747abf1",
+      "conversationId": "conv-60207e98-21c6-4201-b435-1065c045c414",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "do you remember my previous problem",
+      "createdAt": "2026-12-19T17:14:34.085Z"
+    },
+    {
+      "id": "94d039c8-1262-4d97-a8e3-e675167d380d",
+      "conversationId": "conv-60207e98-21c6-4201-b435-1065c045c414",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "Welcome back! Yes, I see you previously had recurring Wi‑Fi disconnections on your Dell Inspiron running Windows 11. We resolved that by updating the Wi‑Fi driver and running the Windows network troubleshooter. How can I assist you today?",
+      "createdAt": "2026-12-19T17:14:41.979Z",
+      "recalledMemories": [
+        {
+          "id": "1b7b7e90-b8b1-47a2-ba0d-c59b4853c6b5",
+          "documentId": "6c56436e-00a7-49d7-9da7-5487b12afe12",
+          "text": "Customer reported recurring Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:12.165000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "b51412f7-c45c-4dc4-89f4-d0d30c8a9277",
+          "documentId": "a7422bea-01e8-4734-b353-77974b80c98f",
+          "text": "Customer reports recurring Wi-Fi disconnection issues on a Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: Customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:45.043000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c7ae9962-bcd1-4d49-9d03-c44d3f6a2789",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer reported frequent Wi-Fi disconnections on a Dell Inspiron running Windows 11. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "7d100074-7d52-424c-857f-f997d5c7b9c5",
+          "documentId": "a79be90d-757f-4497-b145-9d9d9b9cf42a",
+          "text": "Customer reports persistent Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: Customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:41:50.873000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "b52f130a-ec82-49fd-a65c-ff13efae87ac",
+          "documentId": "920d39f5-8abe-4714-a77f-72aa0ed472fd",
+          "text": "Customer reported that their laptop Wi-Fi disconnects every few minutes. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "13c5120e-1dba-4863-ac4f-bd7bd74faf06",
+          "documentId": null,
+          "text": "The customer attempted to resolve Wi-Fi issues by restarting the router, but it failed.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "e589bdfa-7665-4d44-8b60-2b0896687298",
+          "documentId": null,
+          "text": "Restarting the router did not resolve the customer's issue.",
+          "category": "solution_failed",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:49.924000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "20a549df-eeac-49f6-81bc-071d6f0b774d",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer attempted to resolve Wi-Fi issues by restarting the router, but it failed. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "31ac5feb-7376-4ea2-a1ec-fadcc88709e4",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue on the customer's Dell Inspiron running Windows 11 was resolved by updating the driver on 2026-12-19.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:45.043000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6eafd77c-316e-45c2-9a69-f2877e1bdd7a",
+          "documentId": "6bc5d3ea-fc0f-467e-a082-d5e7ac1674fd",
+          "text": "Customer reported that restarting the router failed to resolve their Wi-Fi issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:49.924000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "096499bc-cc75-40c4-b62c-3d71397030b0",
+          "documentId": "2e738a9f-e720-4229-90dd-4bbd97551b5f",
+          "text": "Customer reported that restarting the router did not resolve their issue. | When: 2026-12-19 | Involving: Customer | Troubleshooting step failed.",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "a8d8013f-537b-4430-a194-251ce4db57b5",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "b7880485-a4bf-447e-b531-af0801f4125d",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:45.043000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "426e93ea-d712-4590-a725-19ec03547d29",
+          "documentId": "fbf2f9ca-6a2b-45fa-b1e5-dc1b243f782b",
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "55fcf8ae-5ea2-475e-851d-52f3aa7d51f0",
+          "documentId": "4a65d13b-9877-4019-944d-817ec773ff92",
+          "text": "Customer reported that updating the Wi-Fi driver resolved their Wi-Fi connectivity issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:54.713000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "78526504-3e4d-4303-93fa-abe36deeaa0b",
+          "documentId": "bbbbec29-2b84-4740-8471-34313061325e",
+          "text": "Running Windows network troubleshooter resolved the Wi-Fi issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:15.469000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11"
+          ]
+        },
+        {
+          "id": "6eed2960-20d0-45b5-81db-fedaec1a49d8",
+          "documentId": null,
+          "text": "The customer's laptop is a Dell Inspiron running Windows 11.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6a669e88-1c39-41ec-b2c7-d81f609ad930",
+          "documentId": null,
+          "text": "Customer is using a Dell Inspiron laptop.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:47.605000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "de5f6cf5-deb2-40ab-8955-879e42b518d3",
+          "documentId": "84939773-4cba-444a-97ef-08cd0b93a6f7",
+          "text": "Customer resolved their Wi-Fi issue by running the Windows network troubleshooter. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:52.419000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11"
+          ]
+        },
+        {
+          "id": "c3f8478f-8c97-4047-8d68-055bcd6515fc",
+          "documentId": null,
+          "text": "Customer is running Windows 11.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:47.605000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "59bc095e-c1c9-454d-ab5c-02a6c86ecbda",
+          "documentId": "ed833ee0-56df-4303-90f2-970935fe8351",
+          "text": "Customer is using a Dell Inspiron laptop running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "67706183-2d05-4abf-b7cf-d147cc1ec6b6",
+          "documentId": "4e02134c-1cff-4384-8bb0-c7f3520624cb",
+          "text": "Customer uses a Dell Inspiron laptop with Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:47.605000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "5d88f9e4-be34-43db-b626-529792b39820",
+          "documentId": "86f40c68-872c-4047-ac94-9a13c67d603e",
+          "text": "Customer uses a Dell Inspiron laptop running Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "4a50d934-2976-4803-ad4c-b38d3cacb28b",
+          "documentId": null,
+          "text": "The Wi-Fi issue was resolved by running the Windows network troubleshooter on 2026-12-19, replacing the previous resolution of updating the Wi-Fi driver.",
+          "category": "solution_worked",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:54.713000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        }
+      ],
+      "savedMemories": [],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": true,
+        "recalledCount": 24,
+        "retained": false,
+        "retainedCount": 0,
+        "reflectionUsed": true
+      },
+      "suggestedNextSteps": [
+        "Describe the current issue",
+        "Ask for a new troubleshooting step",
+        "Close the conversation"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "69cd6c8d-4264-4fe0-b408-1fe16e79f4ac",
+      "conversationId": "conv-60207e98-21c6-4201-b435-1065c045c414",
+      "customerId": "CUST-261C00",
+      "role": "user",
+      "content": "yes updating the wifi driver helped me",
+      "createdAt": "2026-12-19T17:15:33.804Z"
+    },
+    {
+      "id": "fdb45482-6513-4b4c-85f6-3c1f6f2f7e98",
+      "conversationId": "conv-60207e98-21c6-4201-b435-1065c045c414",
+      "customerId": "CUST-261C00",
+      "role": "assistant",
+      "content": "I'm glad to hear that updating the Wi‑Fi driver solved the problem! If anything else comes up, just let me know.",
+      "createdAt": "2026-12-19T17:15:46.187Z",
+      "recalledMemories": [
+        {
+          "id": "426e93ea-d712-4590-a725-19ec03547d29",
+          "documentId": "fbf2f9ca-6a2b-45fa-b1e5-dc1b243f782b",
+          "text": "Updating the Wi-Fi driver resolved the laptop's frequent disconnects. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:40:53.251000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "55fcf8ae-5ea2-475e-851d-52f3aa7d51f0",
+          "documentId": "4a65d13b-9877-4019-944d-817ec773ff92",
+          "text": "Customer reported that updating the Wi-Fi driver resolved their Wi-Fi connectivity issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:54.713000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "31ac5feb-7376-4ea2-a1ec-fadcc88709e4",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue on the customer's Dell Inspiron running Windows 11 was resolved by updating the driver on 2026-12-19.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:45.043000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "b7880485-a4bf-447e-b531-af0801f4125d",
+          "documentId": null,
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:45.043000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "a8d8013f-537b-4430-a194-251ce4db57b5",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "The Wi-Fi disconnection issue was resolved by updating the driver. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.828000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "Wi-Fi driver"
+          ]
+        },
+        {
+          "id": "4a50d934-2976-4803-ad4c-b38d3cacb28b",
+          "documentId": null,
+          "text": "The Wi-Fi issue was resolved by running the Windows network troubleshooter on 2026-12-19, replacing the previous resolution of updating the Wi-Fi driver.",
+          "category": "solution_worked",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:54.713000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Wi-Fi driver",
+            "laptop"
+          ]
+        },
+        {
+          "id": "b51412f7-c45c-4dc4-89f4-d0d30c8a9277",
+          "documentId": "a7422bea-01e8-4734-b353-77974b80c98f",
+          "text": "Customer reports recurring Wi-Fi disconnection issues on a Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: Customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:45.043000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "1b7b7e90-b8b1-47a2-ba0d-c59b4853c6b5",
+          "documentId": "6c56436e-00a7-49d7-9da7-5487b12afe12",
+          "text": "Customer reported recurring Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:12.165000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "7d100074-7d52-424c-857f-f997d5c7b9c5",
+          "documentId": "a79be90d-757f-4497-b145-9d9d9b9cf42a",
+          "text": "Customer reports persistent Wi-Fi disconnection issues on their Dell Inspiron running Windows 11. | When: 2026-12-19 | Involving: Customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:41:50.873000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c7ae9962-bcd1-4d49-9d03-c44d3f6a2789",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer reported frequent Wi-Fi disconnections on a Dell Inspiron running Windows 11. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "b52f130a-ec82-49fd-a65c-ff13efae87ac",
+          "documentId": "920d39f5-8abe-4714-a77f-72aa0ed472fd",
+          "text": "Customer reported that their laptop Wi-Fi disconnects every few minutes. | When: 2026-12-19 | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:02.126000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "laptop"
+          ]
+        },
+        {
+          "id": "78526504-3e4d-4303-93fa-abe36deeaa0b",
+          "documentId": "bbbbec29-2b84-4740-8471-34313061325e",
+          "text": "Running Windows network troubleshooter resolved the Wi-Fi issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:15.469000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11"
+          ]
+        },
+        {
+          "id": "de5f6cf5-deb2-40ab-8955-879e42b518d3",
+          "documentId": "84939773-4cba-444a-97ef-08cd0b93a6f7",
+          "text": "Customer resolved their Wi-Fi issue by running the Windows network troubleshooter. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_worked",
+          "context": "SmartResolve support chat (solution worked)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:52.419000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11"
+          ]
+        },
+        {
+          "id": "67706183-2d05-4abf-b7cf-d147cc1ec6b6",
+          "documentId": "4e02134c-1cff-4384-8bb0-c7f3520624cb",
+          "text": "Customer uses a Dell Inspiron laptop with Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:47.605000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "59bc095e-c1c9-454d-ab5c-02a6c86ecbda",
+          "documentId": "ed833ee0-56df-4303-90f2-970935fe8351",
+          "text": "Customer is using a Dell Inspiron laptop running Windows 11. | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:39:05.738000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6eed2960-20d0-45b5-81db-fedaec1a49d8",
+          "documentId": null,
+          "text": "The customer's laptop is a Dell Inspiron running Windows 11.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.808000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "c3f8478f-8c97-4047-8d68-055bcd6515fc",
+          "documentId": null,
+          "text": "Customer is running Windows 11.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:47.605000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "5d88f9e4-be34-43db-b626-529792b39820",
+          "documentId": "86f40c68-872c-4047-ac94-9a13c67d603e",
+          "text": "Customer uses a Dell Inspiron laptop running Windows 11 | When: 2026-12-19 | Involving: customer",
+          "category": "environment",
+          "context": "SmartResolve support chat (environment)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:56.783000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "6a669e88-1c39-41ec-b2c7-d81f609ad930",
+          "documentId": null,
+          "text": "Customer is using a Dell Inspiron laptop.",
+          "category": "environment",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:43:47.605000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "Windows 11",
+            "Dell Inspiron"
+          ]
+        },
+        {
+          "id": "13c5120e-1dba-4863-ac4f-bd7bd74faf06",
+          "documentId": null,
+          "text": "The customer attempted to resolve Wi-Fi issues by restarting the router, but it failed.",
+          "category": "past_ticket",
+          "context": null,
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "6eafd77c-316e-45c2-9a69-f2877e1bdd7a",
+          "documentId": "6bc5d3ea-fc0f-467e-a082-d5e7ac1674fd",
+          "text": "Customer reported that restarting the router failed to resolve their Wi-Fi issue. | When: 2026-12-19 | Involving: customer",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:49.924000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "e589bdfa-7665-4d44-8b60-2b0896687298",
+          "documentId": null,
+          "text": "Restarting the router did not resolve the customer's issue.",
+          "category": "solution_failed",
+          "context": null,
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:43:49.924000+00:00",
+          "source": "customer",
+          "type": "observation",
+          "entities": [
+            "Wi-Fi",
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "096499bc-cc75-40c4-b62c-3d71397030b0",
+          "documentId": "2e738a9f-e720-4229-90dd-4bbd97551b5f",
+          "text": "Customer reported that restarting the router did not resolve their issue. | When: 2026-12-19 | Involving: Customer | Troubleshooting step failed.",
+          "category": "solution_failed",
+          "context": "SmartResolve support chat (solution failed)",
+          "occurredAt": "2026-12-19T00:00:00+00:00",
+          "mentionedAt": "2026-12-19T16:39:07.699000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        },
+        {
+          "id": "20a549df-eeac-49f6-81bc-071d6f0b774d",
+          "documentId": "8c6a168a-2340-4148-ba05-3ce5d020d122",
+          "text": "Customer attempted to resolve Wi-Fi issues by restarting the router, but it failed. | Involving: customer",
+          "category": "past_ticket",
+          "context": "SmartResolve support chat (past ticket)",
+          "occurredAt": null,
+          "mentionedAt": "2026-12-19T16:40:58.818000+00:00",
+          "source": "customer",
+          "type": "world",
+          "entities": [
+            "customer",
+            "router"
+          ]
+        }
+      ],
+      "savedMemories": [
+        {
+          "category": "solution_worked",
+          "text": "Updating the Wi‑Fi driver resolved the customer's Wi‑Fi connectivity issue"
+        },
+        {
+          "category": "past_ticket",
+          "text": "Support issue \"Wi‑Fi driver update resolved connectivity issue\" (status: resolved): Customer confirmed that updating the Wi‑Fi driver fixed the frequent disconnections on their Dell Inspiron running Windows 11."
+        }
+      ],
+      "memoryStatus": {
+        "configured": true,
+        "reachable": true,
+        "recalled": true,
+        "recalledCount": 24,
+        "retained": true,
+        "retainedCount": 2,
+        "reflectionUsed": true
+      },
+      "suggestedNextSteps": [
+        "Ask if any other issues need assistance",
+        "Offer to check for driver updates",
+        "Provide tips for maintaining Wi‑Fi stability"
+      ],
+      "modelUsed": "openai/gpt-oss-120b"
+    }
+  ],
+  "analytics": {
+    "totalInteractions": 8,
+    "successfulMemoryRetrievals": 6,
+    "sensitiveBlocksCount": 0
+  }
+}
