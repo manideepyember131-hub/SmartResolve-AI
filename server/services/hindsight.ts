@@ -1,6 +1,6 @@
 import { HindsightClient, HindsightError } from '@vectorize-io/hindsight-client';
 import type { MemoryCategory, MemoryItem, ServiceHealth } from '../../shared/types.js';
-import { deriveCustomerBankId } from '../security.js';
+import { deriveCustomerBankId } from '../security.ts';
 
 const DEFAULT_BASE_URL = 'https://api.hindsight.ai';
 const ensuredBanks = new Set<string>();

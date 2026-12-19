@@ -16,7 +16,7 @@ import {
   normalizeCustomerId,
   scanAndRedactSensitiveInfo,
   verifyPassword,
-} from './server/security.js';
+} from './server/security.ts';
 import {
   addOrUpdateTicket,
   appendMessage,

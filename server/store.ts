@@ -8,7 +8,7 @@ import type {
   DashboardAnalytics,
   SupportTicket,
 } from '../shared/types.js';
-import { hashToken } from './security.js';
+import { hashToken } from './security.ts';
 
 export interface StoredUser extends CustomerProfile {
   passwordHash?: string; // Absent on demo-only accounts signed in via /api/auth/demo allowlist
